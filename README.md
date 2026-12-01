@@ -19,7 +19,7 @@ Multimodal large language models · Video understanding & generation · World mo
 ## 🧑‍🔬 About Me
 
 - 🎓 I expect to begin joint Ph.D. training at **Shanghai Jiao Tong University** and **Shanghai Innovation Institute** in September 2027. I’m currently a Software Engineering undergraduate at **Tongji University** (2023–present).
-- 🔎 I’m seeking internships in **foundation models, multimodal AI, and world models**. My schedule is flexible.
+- 🔎 **Actively seeking internships** in foundation models, multimodal AI, and world models · Flexible schedule
 - 💼 Research Intern at **Tencent PCG / Tencent Video** (Oct 2026 – present). I’m responsible for training **RallyVideo**, our video foundation model. I build data pipelines to clean training data and select high-quality samples, and I run evaluations. I also study memory mechanisms in world models and joint audio-video editing.
 - 🔬 I work on **multimodal large language models**, **video understanding and generation**, and **world models** — how models listen, look, reason, and revise.
 - 🛠️ I like research whose failures are visible, and I build tools that keep intermediate artifacts open to inspection.
