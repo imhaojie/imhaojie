@@ -53,9 +53,16 @@ Multimodal large language models · Video understanding & generation · World mo
   </tr>
 </table>
 
-## 📄 Preprints
+## 📄 Preprints & Submissions
 
 <table>
+  <tr>
+    <td colspan="2">
+      <b>WorldOdom: Closing the Loop on Pose Blindness in Interactive Video World Models</b><br>
+      <b>Haojie Hu</b> (first author)<br>
+      <i>CVPR 2027 · Under review</i>
+    </td>
+  </tr>
   <tr>
     <td width="230" align="center">
       <a href="https://arxiv.org/abs/2608.02218"><img src="https://imhaojie.github.io/assets/thumbs/postermeld-teaser.jpg" width="220" alt="PosterMELD"></a>
@@ -63,7 +70,7 @@ Multimodal large language models · Video understanding & generation · World mo
     <td>
       <b><a href="https://arxiv.org/abs/2608.02218">PosterMELD: Multi-Agent Paper-to-Poster Generation for Controllable Design Diversity with Editable Print-Ready Outputs</a></b><br>
       <b>Haojie Hu</b>, Chenhao Dang, Yaojia Liu, Hengrui Kang, Conghui He, Weijia Li<br>
-      <i>arXiv:2608.02218</i><br>
+      <i>Submitted to CVPR 2027 · arXiv:2608.02218</i><br>
       <a href="https://arxiv.org/abs/2608.02218">Paper</a> · <a href="https://github.com/imhaojie/PosterMELD">Code</a> · <a href="https://imhaojie.github.io/PosterMELD/">Project page</a>
     </td>
   </tr>
