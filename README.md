@@ -37,8 +37,6 @@ Multimodal large language models · Video understanding & generation · World mo
 
 ## 📝 Publications
 
-<sub><i>* equal contribution, † corresponding author</i></sub>
-
 ### Conference Papers
 
 <table>
@@ -48,7 +46,7 @@ Multimodal large language models · Video understanding & generation · World mo
     </td>
     <td>
       <b>Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation</b><br>
-      <b>Haojie Hu</b><sup>*</sup>, Senda Chen<sup>*</sup>, Ying Shen<sup>†</sup>, Lin Zhang<br>
+      <b>Haojie Hu</b>, Senda Chen, Ying Shen, Lin Zhang<br>
       <i>Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027</i>
     </td>
   </tr>
