@@ -2,7 +2,7 @@
 
 # Hi, I'm Haojie Hu (胡浩杰) 👋
 
-**Incoming Ph.D. Student · Shanghai Jiao Tong University × Shanghai Innovation Institute**
+**Incoming joint Ph.D. student · Shanghai Jiao Tong University × Shanghai Innovation Institute · Expected start: September 2027**
 
 Multimodal large language models · Video understanding & generation · World models
 
@@ -18,7 +18,8 @@ Multimodal large language models · Video understanding & generation · World mo
 
 ## 🧑‍🔬 About Me
 
-- 🎓 B.Eng. in Software Engineering at **Tongji University** (2023 – 2027), and an incoming Ph.D. student at **Shanghai Jiao Tong University**, jointly trained at **Shanghai Innovation Institute**.
+- 🎓 I expect to begin joint Ph.D. training at **Shanghai Jiao Tong University** and **Shanghai Innovation Institute** in September 2027. I’m currently a fourth-year Software Engineering undergraduate at **Tongji University** (2023–present).
+- 🔎 I’m actively seeking internship opportunities and have flexible availability.
 - 💼 Research Intern at **Tencent PCG / Tencent Video** (Oct 2026 – present). I’m responsible for training **RallyVideo**, our video foundation model. I build data pipelines to clean training data and select high-quality samples, and I run evaluations. I also study memory mechanisms in world models and joint audio-video editing.
 - 🔬 I work on **multimodal large language models**, **video understanding and generation**, and **world models** — how models listen, look, reason, and revise.
 - 🛠️ I like research whose failures are visible, and I build tools that keep intermediate artifacts open to inspection.
@@ -129,9 +130,8 @@ Multimodal large language models · Video understanding & generation · World mo
 
 ## 🎓 Education
 
-- Expected 2027.09: Incoming Jointly Trained Ph.D. Student, [Shanghai Innovation Institute](https://www.sii.edu.cn/).
-- Expected 2027.09: Incoming Ph.D. Student, [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/).
-- 2023.09 - 2027.06 (expected): B.Eng., Software Engineering, [Tongji University](https://www.tongji.edu.cn/).
+- [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/) / [Shanghai Innovation Institute](https://www.sii.edu.cn/) · Joint Ph.D. in Computer Science and Technology · Expected start: September 2027
+- [Tongji University](https://www.tongji.edu.cn/) · B.Eng. in Software Engineering (fourth year) · 2023–present
 
 ## 🏅 Honors
 
