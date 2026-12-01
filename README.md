@@ -19,7 +19,7 @@ Multimodal large language models · Video understanding & generation · World mo
 ## 🧑‍🔬 About Me
 
 - 🎓 B.Eng. in Software Engineering at **Tongji University** (2023 – 2027), and an incoming Ph.D. student at **Shanghai Jiao Tong University**, jointly trained at **Shanghai Innovation Institute**.
-- 💼 Research Intern at **Tencent PCG / Tencent Video** (Oct 2026 – present). I evaluate training annotations for the **RallyVideo** video foundation model and study memory mechanisms in world models and joint audio-video editing.
+- 💼 Research Intern at **Tencent PCG / Tencent Video** (Oct 2026 – present). I’m responsible for training **RallyVideo**, our video foundation model. I build data pipelines to clean training data and select high-quality samples, and I run evaluations. I also study memory mechanisms in world models and joint audio-video editing.
 - 🔬 I work on **multimodal large language models**, **video understanding and generation**, and **world models** — how models listen, look, reason, and revise.
 - 🛠️ I like research whose failures are visible, and I build tools that keep intermediate artifacts open to inspection.
 - 📫 Reach me at [3038115521@qq.com](mailto:3038115521@qq.com) or through my [homepage](https://imhaojie.github.io/).
