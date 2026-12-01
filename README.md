@@ -24,47 +24,62 @@ Multimodal large language models · Video understanding & generation · World mo
 - 🛠️ I like research whose failures are visible, and I build tools that keep intermediate artifacts open to inspection.
 - 📫 Reach me at [3038115521@qq.com](mailto:3038115521@qq.com) or through my [homepage](https://imhaojie.github.io/).
 
+## 🔥 News
+
+- [12/2026] ***Listening to the Motion*** was accepted to AAAI 2027 — our work on using sound to verify object motion for audio-visual segmentation.
+- [10/2026] [***To Think or Not to Think***](https://arxiv.org/abs/2610.21613) is now available on arXiv (2610.21613).
+- [10/2026] [***GameBuddy***](https://github.com/imhaojie/BroadcastCode-2026) won the Silver Award (2nd place) at the NBA × AWS BroadcastCode 2026 Hackathon in Zhuhai–Macau.
+- [09/2026] [***To Think or Not to Think***](https://neurips.cc/virtual/2026/poster/148558) was accepted to NeurIPS 2026 — our work on pre-decisional reasoning budgets for referring audio-visual segmentation.
+- [08/2026] [***PosterMELD***](https://arxiv.org/abs/2608.02218) is now available on arXiv (2608.02218).
+- [08/2026] [***To Think or Not to Think***](https://github.com/imhaojie/To-Think-or-Not-to-Think) was released with code and instructions for reproducing the audio-visual segmentation experiments.
+- [06/2026] [***DraftCode***](https://github.com/imhaojie/draftcode) placed third at the AWS Summit Shanghai hackathon and advanced to the Macau round.
+- [05/2026] [***VoxSprite***](https://github.com/imhaojie/VoxSprite) was released as a voice-sampling instrument with Web Audio, an ESP32-S3 keyboard, and reactive LEDs.
+
 ## 📝 Publications
+
+<sub><i>* equal contribution, † corresponding author</i></sub>
+
+### Conference Papers
 
 <table>
   <tr>
     <td width="230" align="center">
-      <a href="https://github.com/imhaojie/SKA-VCT"><img src="https://raw.githubusercontent.com/imhaojie/SKA-VCT/main/assets/teaser.jpg" width="220" alt="Listening to the Motion"></a>
+      <a href="https://imhaojie.github.io/assets/keva-framework.jpg"><img src="https://imhaojie.github.io/assets/thumbs/keva-framework.jpg" width="220" alt="KEVA architecture: spectral-kinematic alignment, motion-prompted queries, boundary refinement"></a>
     </td>
     <td>
-      <b><a href="https://github.com/imhaojie/SKA-VCT">Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation</a></b><br>
+      <b>Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation</b><br>
       <b>Haojie Hu</b><sup>*</sup>, Senda Chen<sup>*</sup>, Ying Shen<sup>†</sup>, Lin Zhang<br>
-      <i>AAAI Conference on Artificial Intelligence (AAAI 2027) · Accepted</i><br>
-      <sub>* Equal contribution · † Corresponding author</sub><br>
-      <a href="https://github.com/imhaojie/SKA-VCT">Code</a>
+      <i>Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027</i>
     </td>
   </tr>
   <tr>
     <td width="230" align="center">
-      <a href="https://arxiv.org/abs/2610.21613"><img src="https://raw.githubusercontent.com/imhaojie/To-Think-or-Not-to-Think/main/assets/teaser.png" width="220" alt="To Think or Not to Think"></a>
+      <a href="https://imhaojie.github.io/assets/think-pipeline.jpg"><img src="https://imhaojie.github.io/assets/thumbs/think-pipeline.jpg" width="220" alt="Pipeline routing each sample to zero, short, or long reasoning before grounding and segmentation"></a>
     </td>
     <td>
       <b><a href="https://arxiv.org/abs/2610.21613">To Think or Not to Think: Pre-Decisional Reasoning Budgets for Referring Audio-Visual Segmentation</a></b><br>
       <b>Haojie Hu</b>, Senda Chen, Ying Shen, Lin Zhang<br>
       <i>Annual Conference on Neural Information Processing Systems (NeurIPS), 2026</i><br>
-      <a href="https://arxiv.org/abs/2610.21613">arXiv:2610.21613</a><br>
+      <i><a href="https://arxiv.org/abs/2610.21613">arXiv:2610.21613</a></i><br>
       <a href="https://arxiv.org/abs/2610.21613">Paper</a> · <a href="https://neurips.cc/virtual/2026/poster/148558">Conference</a> · <a href="https://github.com/imhaojie/To-Think-or-Not-to-Think">Code</a>
     </td>
   </tr>
 </table>
 
-## 📄 Preprints
+<a name="-preprints"></a>
+
+### Preprints
 
 <table>
   <tr>
     <td width="230" align="center">
-      <a href="https://arxiv.org/abs/2608.02218"><img src="https://imhaojie.github.io/assets/thumbs/postermeld-teaser.jpg" width="220" alt="PosterMELD"></a>
+      <a href="https://imhaojie.github.io/assets/postermeld-teaser.png"><img src="https://imhaojie.github.io/assets/thumbs/postermeld-teaser.jpg" width="220" alt="PosterMELD generated posters showing editable, print-ready layouts"></a>
     </td>
     <td>
       <b><a href="https://arxiv.org/abs/2608.02218">PosterMELD: Multi-Agent Paper-to-Poster Generation for Controllable Design Diversity with Editable Print-Ready Outputs</a></b><br>
       <b>Haojie Hu</b>, Chenhao Dang, Yaojia Liu, Hengrui Kang, Conghui He, Weijia Li<br>
-      <i>arXiv:2608.02218</i><br>
-      <a href="https://arxiv.org/abs/2608.02218">Paper</a> · <a href="https://github.com/imhaojie/PosterMELD">Code</a> · <a href="https://imhaojie.github.io/PosterMELD/">Project page</a>
+      <i><a href="https://arxiv.org/abs/2608.02218">arXiv:2608.02218</a></i><br>
+      <a href="https://arxiv.org/abs/2608.02218">Paper</a> · <a href="https://github.com/Shannon4Science/PosterMELD">Code</a> · <a href="https://imhaojie.github.io/PosterMELD/">Project page</a>
     </td>
   </tr>
 </table>
