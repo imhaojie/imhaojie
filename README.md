@@ -29,6 +29,18 @@ Multimodal large language models · Video understanding & generation · World mo
 <table>
   <tr>
     <td width="230" align="center">
+      <a href="https://github.com/imhaojie/SKA-VCT"><img src="https://raw.githubusercontent.com/imhaojie/SKA-VCT/main/assets/teaser.jpg" width="220" alt="Listening to the Motion"></a>
+    </td>
+    <td>
+      <b><a href="https://github.com/imhaojie/SKA-VCT">Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation</a></b><br>
+      <b>Haojie Hu</b><sup>*</sup>, Senda Chen<sup>*</sup>, Ying Shen<sup>†</sup>, Lin Zhang<br>
+      <i>AAAI Conference on Artificial Intelligence (AAAI 2027) · Accepted</i><br>
+      <sub>* Equal contribution · † Corresponding author</sub><br>
+      <a href="https://github.com/imhaojie/SKA-VCT">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="230" align="center">
       <a href="https://arxiv.org/abs/2610.21613"><img src="https://raw.githubusercontent.com/imhaojie/To-Think-or-Not-to-Think/main/assets/teaser.png" width="220" alt="To Think or Not to Think"></a>
     </td>
     <td>
@@ -53,16 +65,6 @@ Multimodal large language models · Video understanding & generation · World mo
       <b>Haojie Hu</b>, Chenhao Dang, Yaojia Liu, Hengrui Kang, Conghui He, Weijia Li<br>
       <i>arXiv:2608.02218</i><br>
       <a href="https://arxiv.org/abs/2608.02218">Paper</a> · <a href="https://github.com/imhaojie/PosterMELD">Code</a> · <a href="https://imhaojie.github.io/PosterMELD/">Project page</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="230" align="center">
-      <a href="https://github.com/imhaojie/SKA-VCT"><img src="https://raw.githubusercontent.com/imhaojie/SKA-VCT/main/assets/teaser.jpg" width="220" alt="Listening to the Motion"></a>
-    </td>
-    <td>
-      <b><a href="https://github.com/imhaojie/SKA-VCT">Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation</a></b><br>
-      <i>Under review</i><br>
-      <a href="https://github.com/imhaojie/SKA-VCT">Code</a>
     </td>
   </tr>
 </table>
