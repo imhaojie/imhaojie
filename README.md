@@ -120,16 +120,6 @@ Multimodal large language models · Video understanding & generation · World mo
       <i>Xiaohongshu AI Builder · Excellence Award</i>
     </td>
   </tr>
-  <tr>
-    <td width="230" align="center">
-      <a href="https://github.com/imhaojie/Stardew-Valley"><img src="https://imhaojie.github.io/assets/thumbs/stardew-title.jpg" width="220" alt="Stardew-Valley"></a>
-    </td>
-    <td>
-      <b><a href="https://github.com/imhaojie/Stardew-Valley">Stardew-Valley</a></b><br>
-      A Cocos2d-x systems project covering map interaction, character control, collision detection, inventory, and farming simulation mechanics.<br>
-      <i>Course project</i>
-    </td>
-  </tr>
 </table>
 
 ## 🎓 Education
@@ -141,17 +131,17 @@ Multimodal large language models · Video understanding & generation · World mo
 
 | | Award | Awarded by / Note | Year |
 | :-: | --- | --- | --- |
-| 🏆 | **Tongji University Academic Pioneer** | Only 6 undergraduates university-wide; sole recipient in the college | 2026 |
+| 🏆 | **Tongji University Academic Pioneer** | 6 undergraduates university-wide; sole recipient in the college | 2026 |
 | 🏆 | **Model Outstanding Student (Top 0.1%)** | Tongji University | 2026 |
-| 🏅 | **National Scholarship (Top 1%)** | Ministry of Education of the People's Republic of China | 2026 |
-| 🥈 | **Silver Award (2nd Place)** | NBA × AWS BroadcastCode Hackathon, Zhuhai–Macau | 2026 |
-| ⭐ | **Computer Science Youth Pioneer** | 10 recipients campus-wide, Tongji University | 2026 |
-| 🏅 | **TusStar (Qidi) Scholarship (Top 1%)** | Tongji University | 2026 |
-| 🥉 | **3rd Place** | AWS × NBA AI Agent Algorithm Challenge (AWS Summit Shanghai) | 2026 |
-| 🥈 | **National Silver Award** | China College Students' Career Planning Competition | 2026 |
-| 🏅 | **National Scholarship (Top 1%)** | Ministry of Education of the People's Republic of China | 2025 |
+| 🏅 | **National Scholarship (Top 1%)** | Ministry of Education of China | 2026 |
+| 🥈 | **NBA × AWS BroadcastCode Macau Hackathon, 2nd Place (Silver Award)** | NBA × AWS | 2026 |
+| 🥉 | **AWS × NBA AI Agent Algorithm Challenge, 3rd Place** | AWS Summit Shanghai | 2026 |
+| ⭐ | **Computer Science Youth Pioneer** | 10 campus-wide, Tongji University | 2026 |
+| 🏅 | **TusStar Scholarship (Top 1%)** | Tongji University | 2026 |
+| 🥈 | **China College Students' Career Planning Competition, National Silver Award** | Ministry of Education of China | 2026 |
+| 🏅 | **National Scholarship (Top 1%)** | Ministry of Education of China | 2025 |
 | 🏅 | **First-Class Outstanding Student Scholarship (Top 5%)** | Tongji University | 2024 |
-| ⭐ | **Outstanding Student & Social Activity Scholarship** | Tongji University | 2024–2026 |
+| ⭐ | **Outstanding Student** | Tongji University | 2024–2025 |
 
 ## 🛠️ Tech Stack
 
