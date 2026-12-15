@@ -10,7 +10,7 @@ Multimodal large language models · Video understanding & generation · World mo
 
 [![Website](https://img.shields.io/badge/Website-imhaojie.github.io-224b8d?style=flat-square&logo=googlechrome&logoColor=white)](https://imhaojie.github.io/)
 [![中文主页](https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E4%B8%BB%E9%A1%B5-imhaojie.github.io%2Fzh-00369f?style=flat-square&logo=googlechrome&logoColor=white)](https://imhaojie.github.io/zh/)
-[![Email](https://img.shields.io/badge/Email-3038115521%40qq.com-d63b3b?style=flat-square&logo=gmail&logoColor=white)](mailto:3038115521@qq.com)
+[![Email](https://img.shields.io/badge/Email-2351493%40tongji.edu.cn-d63b3b?style=flat-square&logo=gmail&logoColor=white)](mailto:2351493@tongji.edu.cn)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-huhaojie-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/huhaojie/)
 [![GitHub](https://img.shields.io/github/followers/imhaojie?style=flat-square&logo=github&label=Followers&color=0f172a)](https://github.com/imhaojie)
 
@@ -25,7 +25,7 @@ Multimodal large language models · Video understanding & generation · World mo
 - 💼 Research Intern at **Tencent PCG / Tencent Video** (Oct 2026 – present). Responsible for training **RallyVideo**, the team's video foundation model—building data pipelines to clean and filter training data and running evaluations—while exploring temporal memory mechanisms in world models and joint audio-video editing.
 - 🔬 Previously interned at **Shanghai AI Laboratory / Tsinghua SIGS** (first author of **PosterMELD**) and **School of Artificial Intelligence, SJTU** (multi-view video understanding).
 - 🛠️ My research spans **video foundation models & world models**, **multimodal reasoning & audio-visual understanding**, and **verifiable multimodal agents**.
-- 📫 Reach me at [3038115521@qq.com](mailto:3038115521@qq.com) or through my [homepage](https://imhaojie.github.io/) ([中文版](https://imhaojie.github.io/zh/)).
+- 📫 Reach me at [2351493@tongji.edu.cn](mailto:2351493@tongji.edu.cn) or through my [homepage](https://imhaojie.github.io/) ([中文版](https://imhaojie.github.io/zh/)).
 
 ## 🔥 News
 
