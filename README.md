@@ -28,7 +28,7 @@ Multimodal large language models · Video understanding & generation · World mo
 
 ## 🔥 News
 
-- [12/2026] 🏆 Awarded **Tongji University Academic Pioneer** (only 6 undergraduates selected university-wide; sole recipient in the college)!
+- [12/2026] 🏆 Awarded **Tongji University Academic Star** (only 6 undergraduates selected university-wide; sole recipient in the college)!
 - [12/2026] 🏅 Awarded **Model Outstanding Student (Top 0.1%)** at Tongji University!
 - [12/2026] 🎉 ***Listening to the Motion*** was accepted to **AAAI 2027** (CCF-A, First Author) — using audio-conditioned kinematic verification for robust audio-visual segmentation.
 - [10/2026] 💻 Joined **Tencent PCG / Tencent Video** as a Research Intern working on **RallyVideo** video foundation models and world models.
@@ -37,7 +37,7 @@ Multimodal large language models · Video understanding & generation · World mo
 - [10/2026] 🏅 Awarded the **National Scholarship (Top 1%)** for the second consecutive year (2025 & 2026) and named **Computer Science Youth Pioneer**.
 - [09/2026] 🎉 [***To Think or Not to Think***](https://neurips.cc/virtual/2026/poster/148558) was accepted to **NeurIPS 2026** (CCF-A, First Author) — pre-decisional reasoning budgets for referring audio-visual segmentation.
 - [08/2026] 📄 [***PosterMELD***](https://arxiv.org/abs/2608.02218) is now available on arXiv (2608.02218) with [code](https://github.com/Shannon4Science/PosterMELD) and [project page](https://imhaojie.github.io/PosterMELD/).
-- [06/2026] 🏆 [***DraftCode***](https://github.com/imhaojie/draftcode) placed **3rd** at the AWS Summit Shanghai hackathon and advanced to the Macau round.
+- [06/2026] 🏆 [***DraftCode: NBA Draft War Room***](https://github.com/imhaojie/draftcode) won the **Bronze Award (3rd Place)** at the AWS Summit Shanghai 2026 Hackathon, advancing directly to the **Macau Finals**!
 - [05/2026] 🚀 [***VoxSprite***](https://github.com/imhaojie/VoxSprite) was released as a voice-sampling instrument with Web Audio, an ESP32-S3 keyboard, and reactive LEDs.
 
 ## 📝 Publications
@@ -107,7 +107,7 @@ Multimodal large language models · Video understanding & generation · World mo
     <td>
       <b><a href="https://github.com/imhaojie/draftcode">DraftCode: NBA Draft War Room</a></b><br>
       An auditable NBA draft prediction agent that fuses talent, expert mocks, and market signals across 30 GM personas and 1,500 Monte Carlo scenarios.<br>
-      <i>AWS Summit Shanghai 2026 Hackathon · Third place, advanced to the Macau round</i>
+      <i>AWS Summit Shanghai 2026 Hackathon · Bronze Award (3rd place), advanced directly to the Macau Finals</i>
     </td>
   </tr>
   <tr>
@@ -131,11 +131,11 @@ Multimodal large language models · Video understanding & generation · World mo
 
 | | Award | Awarded by / Note | Year |
 | :-: | --- | --- | --- |
-| 🏆 | **Tongji University Academic Pioneer** | 6 undergraduates university-wide; sole recipient in the college | 2026 |
+| 🏆 | **Tongji University Academic Star** | 6 undergraduates university-wide; sole recipient in the college | 2026 |
 | 🏆 | **Model Outstanding Student (Top 0.1%)** | Tongji University | 2026 |
 | 🏅 | **National Scholarship (Top 1%)** | Ministry of Education of China | 2026 |
 | 🥈 | **NBA × AWS BroadcastCode Macau Hackathon, 2nd Place (Silver Award)** | NBA × AWS | 2026 |
-| 🥉 | **AWS × NBA AI Agent Algorithm Challenge, 3rd Place** | AWS Summit Shanghai | 2026 |
+| 🥉 | **AWS × NBA AI Agent Algorithm Challenge, 3rd Place (Bronze Award)** | AWS Summit Shanghai; advanced directly to Macau Finals | 2026 |
 | ⭐ | **Computer Science Youth Pioneer** | 10 campus-wide, Tongji University | 2026 |
 | 🏅 | **TusStar Scholarship (Top 1%)** | Tongji University | 2026 |
 | 🥈 | **China College Students' Career Planning Competition, National Silver Award** | Ministry of Education of China | 2026 |
