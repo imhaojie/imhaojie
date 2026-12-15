@@ -8,7 +8,8 @@ Multimodal large language models · Video understanding & generation · World mo
 
 <br>
 
-[![Website](https://img.shields.io/badge/Website-imhaojie.github.io-2563eb?style=flat-square&logo=googlechrome&logoColor=white)](https://imhaojie.github.io/)
+[![Website](https://img.shields.io/badge/Website-imhaojie.github.io-224b8d?style=flat-square&logo=googlechrome&logoColor=white)](https://imhaojie.github.io/)
+[![中文主页](https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E4%B8%BB%E9%A1%B5-imhaojie.github.io%2Fzh-00369f?style=flat-square&logo=googlechrome&logoColor=white)](https://imhaojie.github.io/zh/)
 [![Email](https://img.shields.io/badge/Email-3038115521%40qq.com-d63b3b?style=flat-square&logo=gmail&logoColor=white)](mailto:3038115521@qq.com)
 [![GitHub](https://img.shields.io/github/followers/imhaojie?style=flat-square&logo=github&label=Followers&color=0f172a)](https://github.com/imhaojie)
 
@@ -18,23 +19,26 @@ Multimodal large language models · Video understanding & generation · World mo
 
 ## 🧑‍🔬 About Me
 
-- 🎓 I expect to begin joint Ph.D. training at **Shanghai Jiao Tong University** and **Shanghai Innovation Institute** in September 2027. I’m currently a Software Engineering undergraduate at **Tongji University** (2023–present).
-- 🔎 **Actively seeking internships** in foundation models, multimodal AI, and world models · Flexible schedule
-- 💼 Research Intern at **Tencent PCG / Tencent Video** (Oct 2026 – present). I’m responsible for training **RallyVideo**, our video foundation model. I build data pipelines to clean training data and select high-quality samples, and I run evaluations. I also study memory mechanisms in world models and joint audio-video editing.
-- 🔬 I work on **multimodal large language models**, **video understanding and generation**, and **world models** — how models listen, look, reason, and revise.
-- 🛠️ I like research whose failures are visible, and I build tools that keep intermediate artifacts open to inspection.
-- 📫 Reach me at [3038115521@qq.com](mailto:3038115521@qq.com) or through my [homepage](https://imhaojie.github.io/).
+- 🎓 Incoming joint Ph.D. student in Computer Science and Technology at **Shanghai Jiao Tong University** and **Shanghai Innovation Institute** (expected start: September 2027). Currently a Software Engineering undergraduate at **Tongji University** (2023–present, GPA **4.79/5.00**, rank **6/191**, top 3%).
+- 🔎 **Actively seeking research internships** in foundation models, multimodal AI, and world models · Flexible schedule
+- 💼 Research Intern at **Tencent PCG / Tencent Video** (Oct 2026 – present). Responsible for training **RallyVideo**, the team's video foundation model—building data pipelines to clean and filter training data and running evaluations—while exploring temporal memory mechanisms in world models and joint audio-video editing.
+- 🔬 Previously interned at **Shanghai AI Laboratory / Tsinghua SIGS** (first author of **PosterMELD**) and **School of Artificial Intelligence, SJTU** (multi-view video understanding).
+- 🛠️ My research spans **video foundation models & world models**, **multimodal reasoning & audio-visual understanding**, and **verifiable multimodal agents**.
+- 📫 Reach me at [3038115521@qq.com](mailto:3038115521@qq.com) or through my [homepage](https://imhaojie.github.io/) ([中文版](https://imhaojie.github.io/zh/)).
 
 ## 🔥 News
 
-- [12/2026] ***Listening to the Motion*** was accepted to AAAI 2027 — our work on using sound to verify object motion for audio-visual segmentation.
-- [10/2026] [***To Think or Not to Think***](https://arxiv.org/abs/2610.21613) is now available on arXiv (2610.21613).
-- [10/2026] [***GameBuddy***](https://github.com/imhaojie/BroadcastCode-2026) won the Silver Award (2nd place) at the NBA × AWS BroadcastCode 2026 Hackathon in Zhuhai–Macau.
-- [09/2026] [***To Think or Not to Think***](https://neurips.cc/virtual/2026/poster/148558) was accepted to NeurIPS 2026 — our work on pre-decisional reasoning budgets for referring audio-visual segmentation.
-- [08/2026] [***PosterMELD***](https://arxiv.org/abs/2608.02218) is now available on arXiv (2608.02218).
-- [08/2026] [***To Think or Not to Think***](https://github.com/imhaojie/To-Think-or-Not-to-Think) was released with code and instructions for reproducing the audio-visual segmentation experiments.
-- [06/2026] [***DraftCode***](https://github.com/imhaojie/draftcode) placed third at the AWS Summit Shanghai hackathon and advanced to the Macau round.
-- [05/2026] [***VoxSprite***](https://github.com/imhaojie/VoxSprite) was released as a voice-sampling instrument with Web Audio, an ESP32-S3 keyboard, and reactive LEDs.
+- [12/2026] 🏆 Awarded **Tongji University Academic Pioneer** (only 6 undergraduates selected university-wide; sole recipient in the college)!
+- [12/2026] 🏅 Awarded **Model Outstanding Student (Top 0.1%)** at Tongji University!
+- [12/2026] 🎉 ***Listening to the Motion*** was accepted to **AAAI 2027** (CCF-A, First Author) — using audio-conditioned kinematic verification for robust audio-visual segmentation.
+- [10/2026] 💻 Joined **Tencent PCG / Tencent Video** as a Research Intern working on **RallyVideo** video foundation models and world models.
+- [10/2026] 🏆 [***GameBuddy***](https://github.com/imhaojie/BroadcastCode-2026) won **2nd Place (Silver Award)** at the NBA × AWS BroadcastCode 2026 Hackathon in Zhuhai–Macau, presented live to Amazon CTO Dr. Werner Vogels and NBA executives.
+- [10/2026] 📄 [***To Think or Not to Think***](https://arxiv.org/abs/2610.21613) is now available on arXiv (2610.21613).
+- [10/2026] 🏅 Awarded the **National Scholarship (Top 1%)** for the second consecutive year (2025 & 2026) and named **Computer Science Youth Pioneer**.
+- [09/2026] 🎉 [***To Think or Not to Think***](https://neurips.cc/virtual/2026/poster/148558) was accepted to **NeurIPS 2026** (CCF-A, First Author) — pre-decisional reasoning budgets for referring audio-visual segmentation.
+- [08/2026] 📄 [***PosterMELD***](https://arxiv.org/abs/2608.02218) is now available on arXiv (2608.02218) with [code](https://github.com/Shannon4Science/PosterMELD) and [project page](https://imhaojie.github.io/PosterMELD/).
+- [06/2026] 🏆 [***DraftCode***](https://github.com/imhaojie/draftcode) placed **3rd** at the AWS Summit Shanghai hackathon and advanced to the Macau round.
+- [05/2026] 🚀 [***VoxSprite***](https://github.com/imhaojie/VoxSprite) was released as a voice-sampling instrument with Web Audio, an ESP32-S3 keyboard, and reactive LEDs.
 
 ## 📝 Publications
 
@@ -48,7 +52,7 @@ Multimodal large language models · Video understanding & generation · World mo
     <td>
       <b>Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation</b><br>
       <b>Haojie Hu</b>, Senda Chen, Ying Shen, Lin Zhang<br>
-      <i>Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027</i>
+      <i>Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027 (CCF-A)</i>
     </td>
   </tr>
   <tr>
@@ -58,7 +62,7 @@ Multimodal large language models · Video understanding & generation · World mo
     <td>
       <b><a href="https://arxiv.org/abs/2610.21613">To Think or Not to Think: Pre-Decisional Reasoning Budgets for Referring Audio-Visual Segmentation</a></b><br>
       <b>Haojie Hu</b>, Senda Chen, Ying Shen, Lin Zhang<br>
-      <i>Annual Conference on Neural Information Processing Systems (NeurIPS), 2026</i><br>
+      <i>Annual Conference on Neural Information Processing Systems (NeurIPS), 2026 (CCF-A)</i><br>
       <i><a href="https://arxiv.org/abs/2610.21613">arXiv:2610.21613</a></i><br>
       <a href="https://arxiv.org/abs/2610.21613">Paper</a> · <a href="https://neurips.cc/virtual/2026/poster/148558">Conference</a> · <a href="https://github.com/imhaojie/To-Think-or-Not-to-Think">Code</a>
     </td>
@@ -88,11 +92,11 @@ Multimodal large language models · Video understanding & generation · World mo
 <table>
   <tr>
     <td width="230" align="center">
-      <a href="https://github.com/imhaojie/BroadcastCode-2026"><img src="https://raw.githubusercontent.com/imhaojie/BroadcastCode-2026/main/docs/assets/project/demo-intro.jpg" width="220" alt="GameBuddy basketball video demo"></a>
+      <a href="https://github.com/imhaojie/BroadcastCode-2026"><img src="https://imhaojie.github.io/assets/thumbs/gamebuddy-demo.jpg" width="220" alt="GameBuddy basketball video demo"></a>
     </td>
     <td>
       <b><a href="https://github.com/imhaojie/BroadcastCode-2026">GameBuddy: AI Basketball Companion</a></b><br>
-      Turns basketball video and official game data into evidence-backed play breakdowns with AI commentary and an enhanced replay.<br>
+      Turns basketball video and official game data into evidence-backed play breakdowns with AI commentary and an enhanced replay. Presented live to Amazon CTO Dr. Werner Vogels and NBA executives.<br>
       <i>NBA × AWS BroadcastCode 2026 Hackathon, Zhuhai–Macau · Silver Award (2nd place)</i>
     </td>
   </tr>
@@ -131,22 +135,23 @@ Multimodal large language models · Video understanding & generation · World mo
 ## 🎓 Education
 
 - [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/) / [Shanghai Innovation Institute](https://www.sii.edu.cn/) · Joint Ph.D. in Computer Science and Technology · Expected start: September 2027
-- [Tongji University](https://www.tongji.edu.cn/) · B.Eng. in Software Engineering · 2023–present
+- [Tongji University](https://www.tongji.edu.cn/) · B.Eng. in Software Engineering · 2023–present (GPA 4.79/5.00, Rank 6/191, Top 3%)
 
 ## 🏅 Honors
 
-| | Award | Awarded by | Year |
+| | Award | Awarded by / Note | Year |
 | :-: | --- | --- | --- |
+| 🏆 | **Tongji University Academic Pioneer** | Only 6 undergraduates university-wide; sole recipient in the college | 2026 |
+| 🏆 | **Model Outstanding Student (Top 0.1%)** | Tongji University | 2026 |
+| 🏅 | **National Scholarship (Top 1%)** | Ministry of Education of the People's Republic of China | 2026 |
 | 🥈 | **Silver Award (2nd Place)** | NBA × AWS BroadcastCode Hackathon, Zhuhai–Macau | 2026 |
-| 🏅 | **National Scholarship** | Ministry of Education of the People's Republic of China | 2026 |
-| 🏅 | **National Scholarship** | Ministry of Education of the People's Republic of China | 2025 |
-| 🏅 | **Qidi Scholarship** | Tongji University | 2026 |
-| 🏅 | **First-Class Outstanding Student Scholarship** | Tongji University | 2024 |
-| 🏅 | **Social Activity Scholarship** | Tongji University | 2025 |
-| 🏅 | **Social Activity Scholarship** | Tongji University | 2024 |
-| ⭐ | **Outstanding Student** | Tongji University | 2025 |
-| ⭐ | **Outstanding Student** | Tongji University | 2024 |
-| ⭐ | **Computer Science Youth Pioneer** | School of Computer Science and Technology, Tongji University | 2026 |
+| ⭐ | **Computer Science Youth Pioneer** | 10 recipients campus-wide, Tongji University | 2026 |
+| 🏅 | **TusStar (Qidi) Scholarship (Top 1%)** | Tongji University | 2026 |
+| 🥉 | **3rd Place** | AWS × NBA AI Agent Algorithm Challenge (AWS Summit Shanghai) | 2026 |
+| 🥈 | **National Silver Award** | China College Students' Career Planning Competition | 2026 |
+| 🏅 | **National Scholarship (Top 1%)** | Ministry of Education of the People's Republic of China | 2025 |
+| 🏅 | **First-Class Outstanding Student Scholarship (Top 5%)** | Tongji University | 2024 |
+| ⭐ | **Outstanding Student & Social Activity Scholarship** | Tongji University | 2024–2026 |
 
 ## 🛠️ Tech Stack
 
