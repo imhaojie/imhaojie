@@ -31,7 +31,7 @@ Multimodal large language models · Video understanding & generation · World mo
 
 - [12/2026] 🏆 Awarded **Tongji University Academic Star** (only 6 undergraduates selected university-wide; sole recipient in the college)!
 - [12/2026] 🏅 Awarded **Model Outstanding Student (Top 0.1%)** at Tongji University!
-- [12/2026] 🎉 ***Listening to the Motion*** was accepted to **AAAI 2027** (CCF-A, First Author) — using audio-conditioned kinematic verification for robust audio-visual segmentation.
+- [12/2026] 🎉 [***Listening to the Motion***](https://arxiv.org/abs/2612.19935) was accepted to **AAAI 2027** (CCF-A, First Author) and released on arXiv (2612.19935)!
 - [10/2026] 💻 Joined **Tencent PCG / Tencent Video** as a Research Intern working on **RallyVideo** video foundation models and world models.
 - [10/2026] 🏆 [***GameBuddy***](https://github.com/imhaojie/BroadcastCode-2026) won **2nd Place (Silver Award)** at the NBA × AWS BroadcastCode 2026 Hackathon in Zhuhai–Macau, presented live to Amazon CTO Dr. Werner Vogels and NBA executives.
 - [10/2026] 📄 [***To Think or Not to Think***](https://arxiv.org/abs/2610.21613) is now available on arXiv (2610.21613).
@@ -51,9 +51,11 @@ Multimodal large language models · Video understanding & generation · World mo
       <a href="https://imhaojie.github.io/assets/keva-framework.jpg"><img src="https://imhaojie.github.io/assets/thumbs/keva-framework.jpg" width="220" alt="KEVA architecture: spectral-kinematic alignment, motion-prompted queries, boundary refinement"></a>
     </td>
     <td>
-      <b>Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation</b><br>
+      <b><a href="https://arxiv.org/abs/2612.19935">Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation</a></b><br>
       <b>Haojie Hu</b>, Senda Chen, Ying Shen, Lin Zhang<br>
-      <i>Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027 (CCF-A)</i>
+      <i>Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027 (CCF-A)</i><br>
+      <i><a href="https://arxiv.org/abs/2612.19935">arXiv:2612.19935</a></i><br>
+      <a href="https://arxiv.org/abs/2612.19935">Paper</a>
     </td>
   </tr>
   <tr>
