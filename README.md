@@ -145,6 +145,7 @@ Multimodal large language models · Video understanding & generation · World mo
 | 🥈 | **China College Students' Career Planning Competition, National Silver Award** | Ministry of Education of China | 2026 |
 | 🏅 | **National Scholarship (Top 1%)** | Ministry of Education of China | 2025 |
 | 🏅 | **First-Class Outstanding Student Scholarship (Top 5%)** | Tongji University | 2024 |
+| 🏅 | **Social Activity Scholarship** | Tongji University | 2024–2026 |
 | ⭐ | **Outstanding Student** | Tongji University | 2024–2025 |
 
 ## 🛠️ Tech Stack
