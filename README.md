@@ -49,7 +49,7 @@ Multimodal large language models · Video understanding & generation · World mo
 <table>
   <tr>
     <td width="230" align="center">
-      <a href="https://imhaojie.github.io/assets/keva-framework.jpg"><img src="https://imhaojie.github.io/assets/thumbs/keva-framework.jpg" width="220" alt="KEVA architecture: spectral-kinematic alignment, motion-prompted queries, boundary refinement"></a>
+      <a href="https://imhaojie.github.io/assets/keva-framework.jpg?v=2"><img src="https://imhaojie.github.io/assets/thumbs/keva-framework.jpg?v=2" width="220" alt="KEVA architecture: spectral-kinematic alignment, motion-prompted queries, boundary refinement"></a>
     </td>
     <td>
       <b><a href="https://arxiv.org/abs/2612.19935">Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation</a></b><br>
