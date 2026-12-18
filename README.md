@@ -12,6 +12,8 @@ Multimodal large language models · Video understanding & generation · World mo
 [![中文主页](https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E4%B8%BB%E9%A1%B5-imhaojie.github.io%2Fzh-00369f?style=flat-square&logo=googlechrome&logoColor=white)](https://imhaojie.github.io/zh/)
 [![Email](https://img.shields.io/badge/Email-2351493%40tongji.edu.cn-d63b3b?style=flat-square&logo=gmail&logoColor=white)](mailto:2351493@tongji.edu.cn)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-huhaojie-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/huhaojie/)
+[![X](https://img.shields.io/badge/X-@imhaojie-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/imhaojie)
+[![RedNote](https://img.shields.io/badge/RedNote-%E5%B0%8F%E7%BA%A2%E4%B9%A6-ff2442?style=flat-square&logo=xiaohongshu&logoColor=white)](https://xhslink.com/o/9SU8xGusbPU)
 [![GitHub](https://img.shields.io/github/followers/imhaojie?style=flat-square&logo=github&label=Followers&color=0f172a)](https://github.com/imhaojie)
 
 </div>
