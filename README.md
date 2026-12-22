@@ -40,7 +40,7 @@ Multimodal large language models · Video understanding & generation · World mo
 - [10/2026] 📄 [***To Think or Not to Think***](https://arxiv.org/abs/2610.21613) is now available on arXiv (2610.21613).
 - [10/2026] 🏅 Awarded the **National Scholarship (Top 1%)** for the second consecutive year (2025 & 2026) and named **Computer Science Youth Pioneer**.
 - [09/2026] 🎉 [***To Think or Not to Think***](https://neurips.cc/virtual/2026/poster/148558) was accepted to **NeurIPS 2026** (CCF-A, First Author) — pre-decisional reasoning budgets for referring audio-visual segmentation.
-- [08/2026] 📄 [***PosterMELD***](https://arxiv.org/abs/2608.02218) is now available on arXiv (2608.02218) with [code](https://github.com/Shannon4Science/PosterMELD) and [project page](https://imhaojie.github.io/PosterMELD/).
+- [08/2026] 📄 [***PosterMELD***](https://arxiv.org/abs/2608.02218) is now available on arXiv (2608.02218) with its [project page](https://imhaojie.github.io/PosterMELD/).
 - [06/2026] 🏆 [***DraftCode: NBA Draft War Room***](https://github.com/imhaojie/draftcode) won the **Bronze Award (3rd Place)** at the AWS Summit Shanghai 2026 Hackathon, advancing directly to the **Macau Finals**!
 - [05/2026] 🚀 [***VoxSprite***](https://github.com/imhaojie/VoxSprite) was released as a voice-sampling instrument with Web Audio, an ESP32-S3 keyboard, and reactive LEDs.
 
@@ -70,7 +70,7 @@ Multimodal large language models · Video understanding & generation · World mo
       <b>Haojie Hu</b>, Senda Chen, Ying Shen, Lin Zhang<br>
       <i>Annual Conference on Neural Information Processing Systems (NeurIPS), 2026 (CCF-A)</i><br>
       <i><a href="https://arxiv.org/abs/2610.21613">arXiv:2610.21613</a></i><br>
-      <a href="https://arxiv.org/abs/2610.21613">Paper</a> · <a href="https://neurips.cc/virtual/2026/poster/148558">Conference</a> · <a href="https://github.com/imhaojie/To-Think-or-Not-to-Think">Code</a>
+      <a href="https://arxiv.org/abs/2610.21613">Paper</a> · <a href="https://neurips.cc/virtual/2026/poster/148558">Conference</a>
     </td>
   </tr>
 </table>
@@ -88,7 +88,7 @@ Multimodal large language models · Video understanding & generation · World mo
       <b><a href="https://arxiv.org/abs/2608.02218">PosterMELD: Multi-Agent Paper-to-Poster Generation for Controllable Design Diversity with Editable Print-Ready Outputs</a></b><br>
       <b>Haojie Hu</b>, Chenhao Dang, Yaojia Liu, Hengrui Kang, Conghui He, Weijia Li<br>
       <i><a href="https://arxiv.org/abs/2608.02218">arXiv:2608.02218</a></i><br>
-      <a href="https://arxiv.org/abs/2608.02218">Paper</a> · <a href="https://github.com/Shannon4Science/PosterMELD">Code</a> · <a href="https://imhaojie.github.io/PosterMELD/">Project page</a>
+      <a href="https://arxiv.org/abs/2608.02218">Paper</a> · <a href="https://imhaojie.github.io/PosterMELD/">Project page</a>
     </td>
   </tr>
 </table>
