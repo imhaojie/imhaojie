@@ -30,7 +30,7 @@ Multimodal large language models · Video understanding & generation · World mo
 
 ## 🔥 News
 
-- [12/2026] 🎮 Co-authored [***3DGameAgentBench***](https://arxiv.org/abs/2612.41291), a large-scale benchmark for coding agents in multi-turn 3D game development: **65 games across 9 genres, 529 requests and 1,625 builds**. [Project page](https://3dgameagentbench.github.io/)
+- [12/2026] 🥇 Our paper [***3DGameAgentBench***](https://arxiv.org/abs/2612.41291) reached [**#1 on Hugging Face Daily Papers**](https://huggingface.co/papers/date/2026-12-25) on Dec 25! We tested coding agents across **65 games in 9 genres, 529 requests and 1,625 builds**. [GitHub](https://github.com/suyoumo/3DGameAgentBench) · [Project page](https://3dgameagentbench.github.io/) · [Upvote on 🤗 Hugging Face](https://huggingface.co/papers/2612.41291)
 - [12/2026] 🏆 Awarded **Tongji University Academic Star** (only 6 undergraduates selected university-wide; sole recipient in the college)!
 - [12/2026] 🏅 Awarded **Model Outstanding Student (Top 0.1%)** at Tongji University!
 - [12/2026] 🎉 [***Listening to the Motion***](https://arxiv.org/abs/2612.19935) was accepted to **AAAI 2027** (CCF-A, First Author) and released on arXiv (2612.19935)!
@@ -87,9 +87,10 @@ Multimodal large language models · Video understanding & generation · World mo
       <b><a href="https://arxiv.org/abs/2612.41291">3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</a></b><br>
       Yuanhang Xiao, Weijia Zhang, Qiyi Wang, …, <b>Haojie Hu</b>, Youxin Jiang<br>
       <i><a href="https://arxiv.org/abs/2612.41291">arXiv:2612.41291</a> · Co-author</i><br>
+      <a href="https://huggingface.co/papers/date/2026-12-25"><img src="https://imhaojie.github.io/assets/hf-daily-papers-1.svg" width="240" align="absmiddle" alt="Hugging Face Daily Papers #1"></a> · Dec 25, 2026<br>
       Can coding agents handle 5–11 rounds of changes without breaking features users still want? We evaluated <b>25 agent configurations</b> with <b>1,071 tests</b> covering gameplay, physics, timing, controls, rendering and UI. We also replayed earlier builds and collected <b>2,301 blind comparisons</b> from players.<br>
       Of 53 builds that passed every final-turn test, <b>25</b> still failed an earlier requirement that remained in force.<br>
-      <a href="https://arxiv.org/pdf/2612.41291">Paper</a> · <a href="https://3dgameagentbench.github.io/">Project page</a>
+      <a href="https://github.com/suyoumo/3DGameAgentBench">GitHub</a> · <a href="https://arxiv.org/abs/2612.41291">arXiv</a> · <a href="https://arxiv.org/pdf/2612.41291">PDF</a> · <a href="https://3dgameagentbench.github.io/">Project page</a> · <a href="https://huggingface.co/papers/2612.41291">🤗 Upvote on Hugging Face</a>
     </td>
   </tr>
   <tr>
