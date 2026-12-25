@@ -30,7 +30,7 @@ Multimodal large language models · Video understanding & generation · World mo
 
 ## 🔥 News
 
-- [12/2026] 🥇 Our paper [***3DGameAgentBench***](https://arxiv.org/abs/2612.41291) reached [**#1 on Hugging Face Daily Papers**](https://huggingface.co/papers/date/2026-12-25) on Dec 25! We tested coding agents across **65 games in 9 genres, 529 requests and 1,625 builds**. [GitHub](https://github.com/suyoumo/3DGameAgentBench) · [Project page](https://3dgameagentbench.github.io/) · [Upvote on 🤗 Hugging Face](https://huggingface.co/papers/2612.41291)
+- [12/2026] 🥇 Our paper [***3DGameAgentBench***](https://arxiv.org/abs/2612.41291) ranked [**#1 on Hugging Face Daily Papers**](https://huggingface.co/papers/date/2026-12-25) on December 25!
 - [12/2026] 🏆 Awarded **Tongji University Academic Star** (only 6 undergraduates selected university-wide; sole recipient in the college)!
 - [12/2026] 🏅 Awarded **Model Outstanding Student (Top 0.1%)** at Tongji University!
 - [12/2026] 🎉 [***Listening to the Motion***](https://arxiv.org/abs/2612.19935) was accepted to **AAAI 2027** (CCF-A, First Author) and released on arXiv (2612.19935)!
