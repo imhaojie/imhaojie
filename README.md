@@ -81,7 +81,7 @@ Multimodal large language models · Video understanding & generation · World mo
 <table>
   <tr>
     <td width="230" align="center">
-      <a href="https://imhaojie.github.io/assets/3dgameagentbench.jpg"><img src="https://imhaojie.github.io/assets/thumbs/3dgameagentbench.jpg" width="220" alt="Five builds of Expedition Survival showing which requirements persist or change (Xiao et al., Fig. 3, CC BY 4.0)"></a>
+      <a href="https://imhaojie.github.io/assets/3dgameagentbench.jpg?v=2"><img src="https://imhaojie.github.io/assets/thumbs/3dgameagentbench.jpg?v=2" width="220" alt="3DGameAgentBench: 65 games across 9 genres and overall module scores for 25 agent configurations (Xiao et al., Fig. 1, CC BY 4.0)"></a>
     </td>
     <td>
       <b><a href="https://arxiv.org/abs/2612.41291">3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</a></b><br>
