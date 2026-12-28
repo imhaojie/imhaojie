@@ -33,12 +33,12 @@ Multimodal large language models · Video understanding & generation · World mo
 - [12/2026] 🥇 Our paper [***3DGameAgentBench***](https://arxiv.org/abs/2612.41291) ranked [**#1 on Hugging Face Daily Papers**](https://huggingface.co/papers/date/2026-12-25) on December 25!
 - [12/2026] 🏆 Awarded **Tongji University Academic Star** (only 6 undergraduates selected university-wide; sole recipient in the college)!
 - [12/2026] 🏅 Awarded **Model Outstanding Student (Top 0.1%)** at Tongji University!
-- [12/2026] 🎉 [***Listening to the Motion***](https://arxiv.org/abs/2612.19935) was accepted to **AAAI 2027** (CCF-A, First Author) and released on arXiv (2612.19935)!
+- [12/2026] 🎉 [***Listening to the Motion***](https://arxiv.org/abs/2612.19935) was accepted to **AAAI 2027** (CCF-A, Poster, First Author) and released on arXiv (2612.19935)!
 - [10/2026] 💻 Joined **Tencent PCG / Tencent Video** as a Research Intern working on **RallyVideo** video foundation models and world models.
 - [10/2026] 🏆 [***GameBuddy***](https://github.com/imhaojie/BroadcastCode-2026) won **2nd Place (Silver Award)** at the NBA × AWS BroadcastCode 2026 Hackathon in Zhuhai–Macau, presented live to Amazon CTO Dr. Werner Vogels and NBA executives.
 - [10/2026] 📄 [***To Think or Not to Think***](https://arxiv.org/abs/2610.21613) is now available on arXiv (2610.21613).
 - [10/2026] 🏅 Awarded the **National Scholarship (Top 1%)** for the second consecutive year (2025 & 2026) and named **Computer Science Youth Pioneer**.
-- [09/2026] 🎉 [***To Think or Not to Think***](https://neurips.cc/virtual/2026/poster/148558) was accepted to **NeurIPS 2026** (CCF-A, First Author) — pre-decisional reasoning budgets for referring audio-visual segmentation.
+- [09/2026] 🎉 [***To Think or Not to Think***](https://neurips.cc/virtual/2026/poster/148558) was accepted to **NeurIPS 2026** (CCF-A, Poster, First Author) — pre-decisional reasoning budgets for referring audio-visual segmentation.
 - [08/2026] 📄 [***PosterMELD***](https://arxiv.org/abs/2608.02218) is now available on arXiv (2608.02218) with its [project page](https://imhaojie.github.io/PosterMELD/).
 - [06/2026] 🏆 [***DraftCode: NBA Draft War Room***](https://github.com/imhaojie/draftcode) won the **Bronze Award (3rd Place)** at the AWS Summit Shanghai 2026 Hackathon, advancing directly to the **Macau Finals**!
 - [05/2026] 🚀 [***VoxSprite***](https://github.com/imhaojie/VoxSprite) was released as a voice-sampling instrument with Web Audio, an ESP32-S3 keyboard, and reactive LEDs.
@@ -55,7 +55,7 @@ Multimodal large language models · Video understanding & generation · World mo
     <td>
       <b><a href="https://arxiv.org/abs/2612.19935">Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation</a></b><br>
       <b>Haojie Hu</b>, Senda Chen, Ying Shen, Lin Zhang<br>
-      <i>Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027 (CCF-A)</i><br>
+      <i>Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027 (CCF-A, Poster)</i><br>
       <i><a href="https://arxiv.org/abs/2612.19935">arXiv:2612.19935</a></i><br>
       <a href="https://arxiv.org/abs/2612.19935">Paper</a>
     </td>
@@ -67,7 +67,7 @@ Multimodal large language models · Video understanding & generation · World mo
     <td>
       <b><a href="https://arxiv.org/abs/2610.21613">To Think or Not to Think: Pre-Decisional Reasoning Budgets for Referring Audio-Visual Segmentation</a></b><br>
       <b>Haojie Hu</b>, Senda Chen, Ying Shen, Lin Zhang<br>
-      <i>Annual Conference on Neural Information Processing Systems (NeurIPS), 2026 (CCF-A)</i><br>
+      <i>Annual Conference on Neural Information Processing Systems (NeurIPS), 2026 (CCF-A, Poster)</i><br>
       <i><a href="https://arxiv.org/abs/2610.21613">arXiv:2610.21613</a></i><br>
       <a href="https://arxiv.org/abs/2610.21613">Paper</a> · <a href="https://neurips.cc/virtual/2026/poster/148558">Conference</a>
     </td>
